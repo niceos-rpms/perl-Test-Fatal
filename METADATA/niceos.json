@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-fatal:perl-test-fatal:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Try::Tiny) >= 0.31"
+    ],
+    "Requires": [
+      "perl",
+      "perl(Try::Tiny) >= 0.31"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Fatal@0.017-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "806089a52719e3f100dc50a8d710a6ac9136695303d864631c70dd5e08c7662a",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Fatal",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Fatal.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Fatal-0.017.tar.gz",
+        "gost12": "0bc05f0216f8ce51b370dd4836466b9c731ea61d3766f2ae0e967663a803c403",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Fatal-0.017.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Fatal-0.017.tar.gz",
+        "sha256": "37dfffdafb84b762efe96b02fb2aa41f37026c73e6b83590db76229697f3c4a6",
+        "size": 21750,
+        "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Test-Fatal-0.017.tar.gz",
+        "wanted": "Test-Fatal-0.017.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.017-1",
+    "gost12": "6e335258b2dbcedd5298cd8e836ffd065286c49321d2d3f248b8dcc65da978ae",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Test-Fatal",
+    "preprocessed_sha256": "375d5c33f299f2fa5086e47642ad4537acfa6ff65ae329540eae4574f166fac1",
+    "release": "1",
+    "sha256": "01414fe5e0b4d6bae2ea538ff4cb8406f7902917e9e5f2594f8efd31a9d6607f",
+    "summary": "Utilities for testing fatal errors in Perl",
+    "url": "https://metacpan.org/pod/Test::Fatal",
+    "version": "0.017"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
